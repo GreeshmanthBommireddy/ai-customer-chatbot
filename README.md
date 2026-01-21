@@ -412,8 +412,6 @@ DEEPSEEK_API_KEY=...
 AI_MODEL=deepseek-chat
 ```
 
-## 📱 Screenshots
-
 ### Landing Page
 Modern, responsive landing page with feature highlights and CTAs.
 
@@ -477,14 +475,3 @@ JWT_SECRET=<strong-random-secret>
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- OpenAI for GPT models
-- Anthropic for Claude
-- Google for Gemini
-- The React and Node.js communities
-
----
-
-Built with ❤️ for AI-powered customer support
